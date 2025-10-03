@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Itim&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Monomaniac+One&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Sansita+Swashed:wght@300..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Itim&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Monomaniac+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Sansita+Swashed:wght@300..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Monomaniac+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Sansita+Swashed:wght@300..900&display=swap');
+    </style>
+    <title>cv4</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: url("./image/bghome.png") no-repeat center center/cover;
+            height: 100vh;
+            color: #fff;
+        }
+
+        /* ---------- NAV BAR ---------- */
+        .nav-bar {
+            width: 100%;
+            padding: 20px 80px;
+            display: grid;
+            grid-template-columns: 1fr 1000px;
+            align-items: center;
+
+        }
+
+        .logo img {
+            width: 80px;
+
+        }
+
+        .menu-bar {
+            display: flex;
+            gap: 40px;
+
+        }
+
+        .menu-bar a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: 600;
+            font-size: 16px;
+            transition: color 0.3s;
+            font-family: Poppins;
+        }
+
+        .menu-bar a:hover {
+            color: #e4a26f;
+
+        }
+
+        /* ---------- HERO SECTION ---------- */
+        .content {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 50px;
+        }
+
+        .box-content {
+            max-width: 600px;
+        }
+
+        .box-content h3 {
+            font-size: 20px;
+            color: #e4a26f;
+            margin-bottom: 10px;
+            font-family: Inter;
+        }
+
+        .box-content h1 {
+
+            font-size: 65px;
+            font-family: Sansita Swashed;
+            line-height: 1.2;
+            margin-bottom: 25px;
+        }
+
+        .group-btn {
+            display: flex;
+            gap: 20px;
+            font-family: Inter;
+        }
+
+        .group-btn a:first-child {
+            background: #a6452f;
+            padding: 12px 28px;
+            border-radius: 5px;
+            color: #fff;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .group-btn a:first-child:hover {
+            background: #8c3622;
+        }
+
+        .group-btn a:last-child {
+            color: #e4a26f;
+            font-weight: 500;
+            text-decoration: none;
+            transition: color 0.3s;
+            align-self: center;
+        }
+
+        .group-btn a:last-child:hover {
+            color: #fff;
+        }
+
+        /*-------------------------- page 2----------------------------  */
+        .topic-box {
+            text-align: center;
+            margin-top: 50px;
+            margin-bottom: 50px;
+
+        }
+
+        .topic-box h1 {
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            font-size: 38px;
+            font-weight: bold;
+            color: #222;
+            font-family: Sansita Swashed;
+            /* ปรับสีตามธีม */
+        }
+
+        .product-section {
+            padding: 40px 80px;
+            text-align: center;
+        }
+
+        .topic-box h1 {
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            margin-bottom: 38px;
+            font-family: Sansita Swashed;
+        }
+
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            font-family: Poppins;
+        }
+
+        .product-card {
+            background: #111 url('bg-texture.jpg') center/cover;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+
+        }
+
+        .product-card img {
+            width: 70%;
+            /* รูปเต็มความกว้างของการ์ด */
+            max-height: 180px;
+            /* จำกัดความสูง */
+            object-fit: contain;
+            /* ปรับขนาดไม่ให้ภาพบิด */
+            margin: 0 auto;
+            /* จัดให้อยู่ตรงกลาง */
+        }
+
+        .product-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price {
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .info-btn {
+            background: transparent;
+            border: 1px solid white;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            color: white;
+            cursor: pointer;
+        }
+
+        .product-card h3 {
+            margin: 0;
+            font-size: 16px;
+            text-align: left;
+        }
+
+        .add-btn {
+            background: #8b3d2c;
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 4px;
+            cursor: pointer;
+            align-self: flex-end;
+            /* ดันปุ่มไปด้านขวาสุด */
+            transition: 0.3s;
+        }
+
+        .add-btn:hover {
+            background: #a84d38;
+        }
+
+        /* --------------------page 3 ----------------------------------------- */
+        .promotion-section {
+            background: url('./image/bgpromotion.png') no-repeat center center/cover;
+            width: 100%;
+            min-height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+            margin-bottom: 100px;
+
+        }
+
+        .text-promo {
+            padding: 20px 30px;
+            border-radius: 8px;
+            max-width: 300px;
+        }
+
+        .text-promo h1 {
+            font-size: 38px;
+            font-weight: bold;
+            color: #8b3d2c;
+            margin-bottom: 15px;
+            font-family: Sansita Swashed;
+        }
+
+        .text-promo p {
+            font-family: Inter;
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .text-promo a {
+            display: inline-block;
+            background: #8b3d2c;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .text-promo a:hover {
+            background: #a84d38;
+        }
+
+        /* ---------------------page 4 --------------------------- */
+        .explore-section {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .explore-section h1 {
+            font-size: 36px;
+            font-family: Sansita Swashed;
+            font-weight: bold;
+            margin-bottom: 50px;
+            color: #111;
+        }
+
+        .category-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        .category-tabs a {
+            text-decoration: none;
+            font-size: 18px;
+            font-family: Poppins;
+            color: #333;
+            position: relative;
+            padding: 5px;
+            transition: color 0.3s;
+        }
+
+        .category-tabs a.active,
+        .category-tabs a:hover {
+            color: #8b3d2c;
+            /* สี theme น้ำตาลแดง */
+        }
+
+        .category-tabs a.active::after,
+        .category-tabs a:hover::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #8b3d2c;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .product-item img {
+            width: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .product-item img:hover {
+            transform: scale(1.05);
+        }
+
+        /* -------------------------------------page 5---------------------------------- */
+        .about-section {
+            background: url('./image/bgabout.png') no-repeat center center/cover;
+            width: 100%;
+            min-height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+            margin-bottom: 50px;
+
+        }
+
+        .text-about {
+            padding: 20px 30px;
+            border-radius: 8px;
+            max-width: 300px;
+        }
+
+        .text-about h1 {
+            font-size: 32px;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 15px;
+            font-family: Sansita Swashed;
+        }
+
+        .text-about p {
+            font-size: 16px;
+            color: #B9B9B9;
+            margin-bottom: 20px;
+        }
+
+        .text-about a {
+            display: inline-block;
+            background: #8b3d2c;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .text-about a:hover {
+            background: #a84d38;
+        }
+
+        /* ------------------- page 6 -------------------------------------- */
+        .featured-section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .featured-section h1 {
+            font-size: 32px;
+            font-family: Sansita Swashed;
+            font-style: italic;
+            font-weight: bold;
+            margin-bottom: 40px;
+            color: #111;
+        }
+
+        .featured-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .featured-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .featured-card img {
+            width: 100%;
+            max-width: 280px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .featured-card img:hover {
+            transform: scale(1.05);
+            /* ซูมเบาๆ เวลา hover */
+        }
+
+        .featured-info {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 280px;
+            font-size: 16px;
+        }
+
+        .featured-info h3 {
+            font-weight: bold;
+            margin: 0;
+            color: #000;
+        }
+
+        .featured-info p {
+            margin: 0;
+            color: #000;
+        }
+
+        /* -----------------------------footer-------------------------------- */
+        .footer {
+            background: #111 url('./image/bgfooter.png') center/cover;
+            color: #fff;
+            padding: 40px 20px 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        .footer-top {
+            display: grid;
+            grid-template-columns: 1fr  1fr;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            width: 80px;
+            height: auto;
+        }
+
+        .social {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+           
+        }
+
+        .social span {
+            font-size: 20px;
+            font-family: Inter;
+            padding: 10px;
+            color: #E9BD8D;
+        }
+
+        .social .icons {
+            display: flex;
+            gap: 12px;
+            /* ระยะห่างระหว่างแต่ละไอคอน */
+        }
+
+        .social .icons a {
+            color: #d4a373;
+            font-size: 40px;
+            transition: color 0.3s;
+        }
+
+        .social .icons a:hover {
+            color: #fff;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 40px;
+            margin: 20px 0;
+        }
+
+        .footer-box h3 {
+            color: #d4a373;
+            margin-bottom: 15px;
+        }
+        .footer-box a {
+            font-size: 14px;
+            margin: 5px 0;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .footer-box a:hover {
+            color: #d4a373;
+        }
+
+        .footer-box ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .news-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .news-item img {
+            width: 50px;
+            height: 50px;
+            border-radius: 4px;
+            margin-right: 10px;
+            object-fit: cover;
+        }
+
+        .news-item .date {
+            font-size: 12px;
+            color: #bbb;
+            margin: 0;
+            font-family: Inter;
+        }
+
+        .news-item .title {
+            margin: 0;
+            font-size: 14px;
+            font-family: Inter;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            font-size: 13px;
+            color: #bbb;
+            margin-top: 20px;
+            border-top: 1px solid rgba(66, 58, 58, 0.1);
+            padding-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- navbar -->
+    <div class="nav-bar">
+        <div class="logo">
+            <a href="#"><img src="./image/logo.png" alt="logo"></a>
+        </div>
+
+        <div class="menu-bar">
+            <a href="#">Home</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Services</a>
+        </div>
+    </div>
+    <!-- text -->
+    <div class="content">
+        <div class="box-content">
+            <h3>Delicious Cafe</h3>
+            <h1>Sweet Treats,<br>Perfect Eats</h1>
+            <div class="group-btn">
+                <a href="#">Shop Now</a>
+                <a href="#">Learn More</a>
+            </div>
+        </div>
+    </div>
+    <!-- ------------------------------------------------------------------- -->
+    <section class="product-section">
+        <div class="topic-box">
+            <h1>Top Products</h1>
+        </div>
+        <div class="product-list">
+            <!-- สินค้า 1 -->
+            <div class="product-card">
+                <img src="./image/product1.png" alt="Bread">
+                <div class="product-info">
+                    <p class="price">40 Baht</p>
+                    <button class="info-btn">i</button>
+                </div>
+                <h3>Whole Grain Bread</h3>
+                <button class="add-btn">Add</button>
+            </div>
+
+            <!-- สินค้า 2 -->
+            <div class="product-card">
+                <img src="./image/product2.png" alt="Bread">
+                <div class="product-info">
+                    <p class="price">40 Baht</p>
+                    <button class="info-btn">i</button>
+                </div>
+                <h3>Whole Grain Bread</h3>
+                <button class="add-btn">Add</button>
+            </div>
+
+            <!-- สินค้า 3 -->
+            <div class="product-card">
+                <img src="./image/product3.png" alt="Bread">
+                <div class="product-info">
+                    <p class="price">40 Baht</p>
+                    <button class="info-btn">i</button>
+                </div>
+                <h3>Whole Grain Bread</h3>
+                <button class="add-btn">Add</button>
+            </div>
+
+            <!-- สินค้า 4 -->
+            <div class="product-card">
+                <img src="./image/product4.png" alt="Bread">
+                <div class="product-info">
+                    <p class="price">40 Baht</p>
+                    <button class="info-btn">i</button>
+                </div>
+                <h3>Whole Grain Bread</h3>
+                <button class="add-btn">Add</button>
+            </div>
+
+            <!-- สินค้า 5 -->
+            <div class="product-card">
+                <img src="./image/product5.png" alt="Bread">
+                <div class="product-info">
+                    <p class="price">40 Baht</p>
+                    <button class="info-btn">i</button>
+                </div>
+                <h3>Whole Grain Bread</h3>
+                <button class="add-btn">Add</button>
+            </div>
+
+            <!-- สินค้า 6 -->
+            <div class="product-card">
+                <img src="./image/product6.png" alt="Bread">
+                <div class="product-info">
+                    <p class="price">40 Baht</p>
+                    <button class="info-btn">i</button>
+                </div>
+                <h3>Whole Grain Bread</h3>
+                <button class="add-btn">Add</button>
+            </div>
+        </div>
+    </section>
+    <!-- ------------------------------------------------------------------- -->
+    <div class="promotion-section">
+        <div class="text-promo">
+            <h1>20% Off Your First Order</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt rem.</p>
+            <a href="#">Learn More</a>
+        </div>
+    </div>
+    <section class="explore-section">
+        <h1>Explore More</h1>
+
+        <div class="category-tabs">
+            <a href="#" class="active">Cake</a>
+            <a href="#">Muffins</a>
+            <a href="#">Croissant</a>
+            <a href="#">Bread</a>
+            <a href="#">Tart</a>
+            <a href="#">Favorite</a>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-item">
+                <img src="./image/product1.1.png" alt="Muffin">
+            </div>
+            <div class="product-item">
+                <img src="./image/product1.2.png" alt="Cake">
+            </div>
+            <div class="product-item">
+                <img src="./image/product1.3.png" alt="Tart">
+            </div>
+            <div class="product-item">
+                <img src="./image/product1.4.png" alt="Bread">
+            </div>
+            <div class="product-item">
+                <img src="./image/product1.5.png" alt="Brownie">
+            </div>
+            <div class="product-item">
+                <img src="./image/product1.6.png" alt="Cupcake">
+            </div>
+        </div>
+
+    </section>
+    <!-- ------------------------------------------------------------------- -->
+    <div class="about-section">
+        <div class="text-about">
+            <h1>About us</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt rem odit labore unde nemo omnis sequi.
+            </p>
+            <a href="#">Read More</a>
+        </div>
+    </div>
+    <!-- ------------------------------------------------------------------- -->
+    <section class="featured-section">
+        <!-- หัวข้อ -->
+        <div class="topic-box">
+            <h1>Featured Treats</h1>
+        </div>
+
+        <!-- รายการสินค้า -->
+        <div class="featured-list">
+            <!-- สินค้า 1 -->
+            <div class="featured-card">
+                <img src="./image/product2.1.png" alt="Puff Pastry">
+                <div class="featured-info">
+                    <h3>Puff Pastry</h3>
+                    <p>8 Baht</p>
+                </div>
+            </div>
+
+            <!-- สินค้า 2 -->
+            <div class="featured-card">
+                <img src="./image/product2.2.png" alt="Doughnuts">
+                <div class="featured-info">
+                    <h3>Doughnuts</h3>
+                    <p>8 Baht</p>
+                </div>
+            </div>
+
+            <!-- สินค้า 3 -->
+            <div class="featured-card">
+                <img src="./image/product2.3.png" alt="Brownies">
+                <div class="featured-info">
+                    <h3>Brownies</h3>
+                    <p>8 Baht</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ------------------------------------------------------------------- -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="logo">
+                <img src="./image/logo.png" alt="KEITHSTON">
+            </div>
+            <div class="social">
+                <span>Follow us</span>
+                <div class="icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="footer-content">
+            <!-- About Us -->
+            <div class="footer-box">
+                <h3>About Us</h3>
+                <p>(02) 807-4500</p>
+                <p>info@sau.ac.th</p>
+                <p>19/1 Phetkasem Road<br>Nongkham Bangkok<br>10160</p>
+            </div>
+
+            <!-- Explore -->
+            <div class="footer-box">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Services</a></li>
+                </ul>
+            </div>
+
+            <!-- Recent News -->
+            <div class="footer-box">
+                <h3>Recent News</h3>
+                <div class="news-item">
+                    <img src="./image/product3.1.png" alt="News">
+                    <div>
+                        <p class="date">June 14, 2025</p>
+                        <p class="title">Puff pastry bliss.</p>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <img src="./image/product3.2.png" alt="News">
+                    <div>
+                        <p class="date">June 14, 2025</p>
+                        <p class="title">Puff pastry bliss.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Bake House. All rights reserved</p>
+        </div>
+    </footer>
+
+    </div>
+</body>
+
+</html>
